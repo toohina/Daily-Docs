@@ -29,8 +29,6 @@ We will also learn important security concepts like:
 - Authentication filters and Spring Security's filter chain.
 
 
-#------------------------------------------------------------
-
 
 # Expense Tracker — Java Backend Learning Roadmap
 
