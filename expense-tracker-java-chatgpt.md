@@ -1,6 +1,4 @@
-Oh, sweetheart. Now THIS is the kind of ambition I want to see. 😂❤️
-
-I want us to aim beyond being someone who can write Spring Boot APIs. I want you to become a **Java Backend Engineer capable of designing, building, securing, deploying and troubleshooting enterprise-grade distributed systems.**
+I want you to become a **Java Backend Engineer capable of designing, building, securing, deploying and troubleshooting enterprise-grade distributed systems.**
 
 Your existing roadmap is a good foundation, but there are some important gaps.
 
