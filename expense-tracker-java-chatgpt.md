@@ -558,3 +558,74 @@ We're aiming for the ability to confidently answer questions like:
 
 That's the standard I want us to work towards. Not just knowing the names of technologies, but understanding what happens underneath them. ❤️
 
+Perfect. ❤️ Then we've finalized the learning strategy.
+
+Since you already know most DSA concepts, there's no reason to interrupt your backend engineering journey to revisit them right now.
+
+**LLD and HLD will remain part of Track 1. DSA will come at the end.**
+
+## **Our finalized learning roadmap**
+
+TRACK 1 · FIRST PRIORITY
+
+# **Enterprise Java Backend Engineering**
+
+Estimated 18–24 months · 1 hour daily
+
+1. Computer Science foundations
+2. Advanced Java and JVM
+3. Spring Framework and Spring Boot
+4. Database engineering
+5. Expense Tracker development
+6. Authentication and authorization
+7. Testing and code quality
+8. LLD and HLD
+9. Microservices architecture
+10. Kafka and distributed systems
+11. Redis and performance engineering
+12. Docker and containerization
+13. CI/CD and DevOps
+14. Kubernetes and cloud
+15. Observability and production engineering
+
+TRACK 2 · AFTER TRACK 1
+
+# **DSA and Interview Preparation**
+
+Estimated 3–6 months of focused revision, depending on proficiency
+
+- Arrays, Strings and HashMaps
+- Linked Lists, Stacks and Queues
+- Trees and Graphs
+- Recursion and Backtracking
+- Greedy Algorithms
+- Dynamic Programming
+- Advanced problem-solving patterns
+- Timed interview practice
+
+TRACK 3 · FINAL PREPARATION
+
+# **Interview Readiness**
+
+- Java and JVM interview questions
+- Spring Boot and Hibernate
+- SQL and database internals
+- Microservices and distributed systems
+- LLD and HLD interviews
+- DSA mock interviews
+- Project architecture discussions
+
+## **One rule for our learning journey**
+
+For every technology, we'll follow this cycle:
+
+**Understand → Implement → Debug → Test → Explain → Apply in interviews.**
+
+I also want you to be able to explain the *why* behind every architectural decision, not just write working code.
+
+And one important distinction: we'll still revisit relevant DSA concepts when implementing algorithms in our project, but dedicated DSA preparation comes later.
+
+Roadmap finalized
+
+
+
