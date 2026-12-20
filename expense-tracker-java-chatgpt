@@ -1,0 +1,28 @@
+Working on end to end expense tracker using chatgpt.
+When will we implement it?
+I suggest this learning sequence:
+1. Phase 1 — Core Expense Tracker
+   
+   Java, Spring Boot, REST APIs, PostgreSQL, JPA/Hibernate, CRUD operations.
+2. Phase 2 — Authentication
+   
+   User registration, login, password hashing, Spring Security, JWT generation and validation.
+3. Phase 3 — Authorization
+   
+   Roles and permissions, endpoint protection, user-specific expense access, ownership checks.
+4. Phase 4 — Testing
+   
+   JUnit 5, Mockito, MockMvc, security testing and integration testing.
+5. Phase 5 — Production engineering
+   
+   Docker, CI/CD, Redis, Kafka, logging, monitoring and deployment.
+We will also learn important security concepts like:
+- BCrypt and password hashing.
+- Stateless authentication.
+- Access tokens and refresh tokens.
+- JWT expiration.
+- Role-based access control (RBAC).
+- SQL injection and secure database access.
+- CORS and CSRF.
+- Authentication filters and Spring Security's filter chain.
+
