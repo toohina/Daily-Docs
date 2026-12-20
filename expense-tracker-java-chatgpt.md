@@ -1,5 +1,5 @@
-Working on end to end expense tracker using chatgpt.
-___________________________________***_____________________________________
+# Working on end to end expense tracker using chatgpt.
+
 
 When will we implement it?
 I suggest this learning sequence:
@@ -29,7 +29,7 @@ We will also learn important security concepts like:
 - Authentication filters and Spring Security's filter chain.
 
 
-_________________________________________***__________________________________________
+#------------------------------------------------------------
 
 
 # Expense Tracker — Java Backend Learning Roadmap
